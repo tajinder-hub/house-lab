@@ -5,4 +5,10 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: Identify the event
-              run: echo "$GITHUB_EVENT_NAME $GITHUB_REF" 
+              run: echo "$GITHUB_EVENT_NAME $GITHUB_REF"
+            - run: pwd && ls -ltra
+            - uses: actions/checkout@v6
+            - run: ls -ltra
+            - run: echo ready > marker.txt
+            - run: cat marker.txt
+               
